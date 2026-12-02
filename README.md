@@ -1,8 +1,6 @@
 # Scientific Calculator
 
-![Python][tech-python] ![JavaScript][tech-javascript] ![TypeScript][tech-typescript] ![C#][tech-csharp] ![.NET][tech-dotnet]
-
-**Browser and build** ![HTML][tech-html] ![Node.js][tech-node-js] for the browser forms and TypeScript compilation.
+![Python][tech-python] ![JavaScript][tech-javascript] ![TypeScript][tech-typescript] ![C#][tech-csharp] ![.NET][tech-dotnet] ![HTML][tech-html] ![Node.js][tech-node-js]
 
 Build the same scientific calculator in multiple widely used programming languages. The goal is to gain a practical foundation in each language by solving a familiar problem and comparing how the implementations work.
 
@@ -207,6 +205,10 @@ Enter an angle in degrees, then choose `sin`, `cos`, or `tan`. The calculator co
 | `90`, `tan` | An error explaining where tangent is undefined |
 
 Tangent is undefined at odd multiples of 90 degrees. As with the browser versions, floating-point rounding can show a few extra digits.
+
+## How the stack is used
+
+Python and C# implement the command-line versions, with .NET running the C# project. HTML provides the browser forms for the JavaScript and TypeScript versions. Node.js tooling compiles the TypeScript version before it runs in the browser.
 
 ## Learnings
 
