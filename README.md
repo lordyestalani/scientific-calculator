@@ -1,5 +1,7 @@
 # Scientific Calculator
 
+![Python][tech-python] ![JavaScript][tech-javascript] ![TypeScript][tech-typescript] ![C#][tech-csharp] ![.NET][tech-dotnet]
+
 Build the same scientific calculator in multiple widely used programming languages. The goal is to gain a practical foundation in each language by solving a familiar problem and comparing how the implementations work.
 
 ## What we'll learn
@@ -218,3 +220,9 @@ All four calculators follow the same flow. They read input, validate it, choose 
 - **The same operation can have different syntax.** The calculator accepts `^` for powers in every version. Python and C# call `math.pow()` and `Math.Pow()`, while JavaScript and TypeScript use `**`. Python has `math.radians()` for degree conversion. The other versions multiply by pi divided by 180.
 - **The math rules carry across languages.** Square roots and logarithms use one number, while powers use two. Logarithms require a positive input, and tangent is undefined at odd multiples of 90 degrees. The terminal versions skip the second prompt for one-number operations, and the browser versions hide the field.
 - **The displayed digits can differ.** For `sin(30°)`, Python displays `0.5` because it formats the result to 15 significant digits. JavaScript, TypeScript, and C# can display `0.49999999999999994`. Running the same examples across versions makes it easier to spot where floating-point rounding and output formatting affect what you see.
+
+[tech-csharp]: https://img.shields.io/badge/C%23-239120?style=flat-square
+[tech-dotnet]: https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white
+[tech-javascript]: https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black
+[tech-python]: https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white
+[tech-typescript]: https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white
