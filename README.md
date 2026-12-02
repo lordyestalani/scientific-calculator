@@ -2,6 +2,8 @@
 
 ![Python][tech-python] ![JavaScript][tech-javascript] ![TypeScript][tech-typescript] ![C#][tech-csharp] ![.NET][tech-dotnet]
 
+**Browser and build** ![HTML][tech-html] ![Node.js][tech-node-js] for the browser forms and TypeScript compilation.
+
 Build the same scientific calculator in multiple widely used programming languages. The goal is to gain a practical foundation in each language by solving a familiar problem and comparing how the implementations work.
 
 ## What we'll learn
@@ -223,6 +225,8 @@ All four calculators follow the same flow. They read input, validate it, choose 
 
 [tech-csharp]: https://img.shields.io/badge/C%23-239120?style=flat-square
 [tech-dotnet]: https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white
+[tech-html]: https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white
 [tech-javascript]: https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black
+[tech-node-js]: https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white
 [tech-python]: https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white
 [tech-typescript]: https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white
